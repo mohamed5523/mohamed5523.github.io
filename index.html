@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mohammed Radwan — AI Project Demos</title>
+<meta name="description" content="Screen-recorded demos of production AI assistants built by Mohammed Radwan: MedRAG, Retail Mall and Pharmacy.">
+<style>
+  :root { --bg:#0f1115; --card:#171a21; --line:#262a33; --text:#e8eaee; --muted:#9aa1ad; --accent:#f2a516; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text);
+         font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  main { max-width:980px; margin:0 auto; padding:48px 20px 64px; }
+  header h1 { margin:0; font-size:30px; letter-spacing:-.01em; }
+  header p { margin:6px 0 0; color:var(--muted); }
+  header nav { margin-top:14px; display:flex; flex-wrap:wrap; gap:14px; font-size:15px; }
+  a { color:var(--accent); text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  .demo { margin-top:40px; background:var(--card); border:1px solid var(--line); border-radius:14px; overflow:hidden; scroll-margin-top:20px; }
+  video { display:block; width:100%; aspect-ratio:16/9; background:#000; }
+  .body { padding:20px 22px 22px; }
+  .body h2 { margin:0; font-size:21px; }
+  .meta { margin:4px 0 12px; color:var(--muted); font-size:14px; }
+  ul { margin:0; padding-left:20px; }
+  li { margin:4px 0; }
+  .note { margin-top:40px; color:var(--muted); font-size:13px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Mohammed Radwan — AI Project Demos</h1>
+    <p>AI Engineer · LLM &amp; RAG systems · Arabic NLP &amp; speech AI</p>
+    <nav>
+      <a href="#medrag">MedRAG</a>
+      <a href="#mall">Retail Mall</a>
+      <a href="#pharmacy">Pharmacy</a>
+      <a href="https://linkedin.com/in/mohamed-radwan-7b1a78264">LinkedIn</a>
+      <a href="https://github.com/mohamed5523">GitHub</a>
+    </nav>
+  </header>
+
+  <section class="demo" id="medrag">
+    <video controls preload="none" playsinline poster="posters/medrag.jpg" src="videos/medrag.mp4"></video>
+    <div class="body">
+      <h2>MedRAG — Hospital AI Assistant</h2>
+      <p class="meta">1:29 · Hybrid RAG · LLM intent routing · MCP · Arabic ASR/TTS · React/TypeScript</p>
+      <ul>
+        <li>Patients ask in Egyptian Arabic about specialists, prices and visiting hours, and book or change appointments in chat.</li>
+        <li>Voice questions: speech is transcribed and answered, with spoken replies.</li>
+        <li>Manager dashboard: upload hospital documents (PDF, DOCX, TXT, MD) that feed the retrieval index.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="demo" id="mall">
+    <video controls preload="none" playsinline poster="posters/mall.jpg" src="videos/mall.mp4"></video>
+    <div class="body">
+      <h2>Retail Mall AI Assistant</h2>
+      <p class="meta">2:17 · GPT-4o · MCP server (55 tools) · 62-intent Arabic NLU · FastAPI · React/TypeScript</p>
+      <ul>
+        <li>Customers ask about products, prices and stock in Egyptian Arabic, answered from the live ERP.</li>
+        <li>Managers get sales reports in chat, plus dashboards for sales by category, suppliers, customers and cheques.</li>
+        <li>Role-based accounts and a mobile layout.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="demo" id="pharmacy">
+    <video controls preload="none" playsinline poster="posters/pharmacy.jpg" src="videos/pharmacy.mp4"></video>
+    <div class="body">
+      <h2>Pharmacy AI Assistant</h2>
+      <p class="meta">1:49 · FastAPI · GPT-4o · 35-intent NLU · React/TypeScript</p>
+      <ul>
+        <li>Sales, stock and trend questions answered in chat from the pharmacy ERP.</li>
+        <li>Pharmacy Insights: patients eligible for MedsCheck, DAA and HMR services, with potential income per service.</li>
+        <li>Discharge suggestions from recent hospital scripts, and a reports dashboard by category.</li>
+      </ul>
+    </div>
+  </section>
+
+  <p class="note">All names, prices and figures shown in the videos are demo data.</p>
+</main>
+</body>
+</html>
